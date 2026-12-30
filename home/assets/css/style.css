@@ -373,6 +373,19 @@ code {
   gap: 12px;
 }
 
+/* Gambar produk pada hero */
+.hero-visual {
+  min-width: 0;
+}
+
+.hero-product-image {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin-inline: auto;
+}
+
 /* M3 Cards & Surfaces */
 .m3-card {
   border-radius: var(--radius-lg);
