@@ -4,6 +4,7 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "preview": "node preview.mjs"
+        "build": "node builder.mjs",
+        "preview": "npm run build && node preview.mjs"
     }
 }
