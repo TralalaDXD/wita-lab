@@ -4,7 +4,7 @@ import { stat, realpath } from 'node:fs/promises';
 import { resolve, relative, isAbsolute, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const root = await realpath(fileURLToPath(new URL('.', import.meta.url)));
+const root = await realpath(fileURLToPath(new URL('./dist/', import.meta.url)));
 const port = Number(process.env.PORT || 8000);
 const types = {
     '.html': 'text/html; charset=utf-8',
