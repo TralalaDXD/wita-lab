@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIGTA — Aris Ahmad | Digital Creative Studio &amp; Web Lab</title>
+  <meta name="description" content="Portal resmi DIGTA oleh Aris Ahmad. Eksplorasi Blog, Lab eksperimen web statis, Galery karya visual, dan Produk digital siap pakai." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-digta.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=3" />
+  <link rel="stylesheet" href="assets/css/style.css?v=3" />
+</head>
+<body>
+  <!-- Top App Bar -->
+  <header class="top-app-bar" id="topAppBar">
+    <div class="container app-bar-inner">
+      <a href="index.html" class="brand" aria-label="DIGTA Beranda">
+        <img src="assets/img/logo-digta.svg" alt="Logo DIGTA" width="36" height="36" class="brand-logo" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">DIGTA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="index.html#ekosistem" class="nav-link">Ekosistem</a>
+        <a href="artikel.html" class="nav-link">Artikel</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="index.html#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="app-bar-actions">
+        <!-- Material You Seed Color Switcher -->
+        <div class="seed-switcher" role="group" aria-label="Pilih Warna Material You">
+          <button type="button" class="seed-dot active" data-seed="ungu-digta" style="--dot-color:#6750A4" title="Ungu Kalem DIGTA" aria-label="Warna Ungu Kalem"></button>
+          <button type="button" class="seed-dot" data-seed="classic-navy" style="--dot-color:#1D4ED8" title="Classic Navy" aria-label="Warna Classic Navy"></button>
+          <button type="button" class="seed-dot" data-seed="sage-leaf" style="--dot-color:#386A4B" title="Sage Organik" aria-label="Warna Sage Organik"></button>
+          <button type="button" class="seed-dot" data-seed="warm-amber" style="--dot-color:#9C441E" title="Terracotta Hangat" aria-label="Warna Terracotta"></button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Ganti Tema Siang atau Malam" title="Ganti Tema Day/Night">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-filled hide-mobile" data-open-contact>
+          Konsultasi
+        </button>
+
+        <button type="button" class="icon-btn show-mobile" id="menuToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-scrim" id="drawerScrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Menu Mobile">
+    <div class="drawer-header">
+      <div class="brand">
+        <img src="assets/img/logo-digta.svg" alt="Logo DIGTA" width="32" height="32" />
+        <span class="brand-divider"></span>
+        <span class="brand-text">DIGTA</span>
+      </div>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Tutup Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link active">Beranda</a>
+      <a href="index.html#ekosistem" class="drawer-link">Ekosistem</a>
+      <a href="artikel.html" class="drawer-link">Artikel</a>
+      <a href="about.html" class="drawer-link">About</a>
+      <a href="index.html#kontak" class="drawer-link">Kontak</a>
+    </nav>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-filled full-width" data-open-contact>Mulai Diskusi</button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="m3-badge">
+            <span class="badge-dot"></span>
+            <span>Material You &bull; DIGTA Studio</span>
+          </div>
+          <h1 class="display-title">
+            Ruang Karya Web Statis &amp; Eksperimen <span class="text-primary">Adaptif &amp; Ringan</span>
+          </h1>
+          <p class="hero-subtitle">
+            Halo, saya <strong>Aris Ahmad</strong>. Melalui <strong>DIGTA</strong>, saya meracik undangan pernikahan digital, kartu ucapan interaktif, catatan perjalanan kreatif, dan arsitektur web statis tanpa framework berat.
+          </p>
+          <div class="hero-actions">
+            <a href="#ekosistem" class="btn btn-filled btn-lg">
+              <span>Jelajahi Ruang DIGTA</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="about.html" class="btn btn-tonal btn-lg">
+              Tentang DIGTA
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="m3-card surface-container-high showcase-card">
+            <div class="showcase-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="showcase-url">digta.my.id</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-banner">
+                <span class="chip chip-tertiary">Dynamic Color M3</span>
+                <h3>Warna Adaptif Sekali Ketuk</h3>
+                <p>Ganti palet warna di bilah atas—seluruh token permukaan, kontainer, dan aksen menyesuaikan otomatis.</p>
+              </div>
+              <div class="showcase-metrics-row">
+                <div class="mini-stat">
+                  <strong>100%</strong>
+                  <span>Vanilla JS</span>
+                </div>
+                <div class="mini-stat">
+                  <strong>4 Pilar</strong>
+                  <span>Blog &bull; Lab &bull; Galery &bull; Produk</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Pilar Utama Tepat di Bawah Hero: Blog, Lab, Galery, dan Produk -->
+    <section class="pillars-section" id="ekosistem" aria-label="Empat Pilar Utama DIGTA">
+      <div class="container">
+        <div class="section-header compact-header">
+          <div>
+            <span class="section-eyebrow">Navigasi Utama</span>
+            <h2 class="section-title">Eksplorasi Ruang DIGTA</h2>
+          </div>
+          <p class="section-hint">Empat jalur utama ekosistem karya dan catatan.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- 1. Blog -->
+          <a href="artikel.html" class="m3-card pillar-card">
+            <div class="pillar-top">
+              <div class="pillar-icon icon-primary">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <span class="pillar-tag">blog.digta.my.id</span>
+            </div>
+            <h3 class="pillar-title">Blog</h3>
+            <p class="pillar-desc">Catatan alur kerja kreatif, cerita keseharian studio, dan tulisan ringan seputar teknologi web.</p>
+            <span class="pillar-cta">
+              <span>Baca Artikel</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </span>
+          </a>
+
+          <!-- 2. Lab -->
+          <a href="#proyek" class="m3-card pillar-card" data-pillar="lab">
+            <div class="pillar-top">
+              <div class="pillar-icon icon-secondary">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3h6"></path>
+                  <path d="M10 3v6.5L4.5 18A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-3L14 9.5V3"></path>
+                  <path d="M7 15h10"></path>
+                </svg>
+              </div>
+              <span class="pillar-tag">Eksperimen</span>
+            </div>
+            <h3 class="pillar-title">Lab</h3>
+            <p class="pillar-desc">Purwarupa arsitektur statis modular, eksperimen vektor SVG murni, dan komponen UI tanpa framework.</p>
+            <span class="pillar-cta">
+              <span>Lihat Eksperimen</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </span>
+          </a>
+
+          <!-- 3. Galery -->
+          <a href="#proyek" class="m3-card pillar-card" data-pillar="galery">
+            <div class="pillar-top">
+              <div class="pillar-icon icon-tertiary">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </div>
+              <span class="pillar-tag">Visual &amp; SVG</span>
+            </div>
+            <h3 class="pillar-title">Galery</h3>
+            <p class="pillar-desc">Etalase ilustrasi vektor, identitas visual, eksplorasi tipografi, dan karya grafis yang pernah dikerjakan.</p>
+            <span class="pillar-cta">
+              <span>Buka Galery</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </span>
+          </a>
+
+          <!-- 4. Produk -->
+          <a href="#proyek" class="m3-card pillar-card" data-pillar="produk">
+            <div class="pillar-top">
+              <div class="pillar-icon icon-primary">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <span class="pillar-tag">Siap Pakai</span>
+            </div>
+            <h3 class="pillar-title">Produk</h3>
+            <p class="pillar-desc">Katalog undangan pernikahan digital, kartu ucapan interaktif, serta template halaman arahan siap rilis.</p>
+            <span class="pillar-cta">
+              <span>Lihat Produk</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog / Sorotan Proyek Sesuai 4 Pilar -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Sorotan Karya</span>
+            <h2 class="section-title">Katalog &amp; Arsip Pilihan</h2>
+          </div>
+          <div class="filter-chips" role="tablist" aria-label="Filter Kategori Karya">
+            <button type="button" class="filter-chip active" data-filter="all">Semua</button>
+            <button type="button" class="filter-chip" data-filter="blog">Blog</button>
+            <button type="button" class="filter-chip" data-filter="lab">Lab</button>
+            <button type="button" class="filter-chip" data-filter="galery">Galery</button>
+            <button type="button" class="filter-chip" data-filter="produk">Produk</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Item Produk 1 -->
+          <article class="m3-card project-card" data-category="produk">
+            <div class="project-thumb thumb-primary">
+              <svg viewBox="0 0 320 180" class="thumb-svg" aria-hidden="true">
+                <circle cx="265" cy="35" r="55" fill="currentColor" opacity="0.14"/>
+                <rect x="44" y="28" width="232" height="124" rx="16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.45"/>
+                <text x="160" y="86" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="18">Undangan Digital</text>
+                <text x="160" y="110" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="12" opacity="0.85">undangan.digta.my.id</text>
+              </svg>
+              <span class="project-badge">Produk</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Katalog Undangan Pernikahan Digital</h3>
+              <p class="project-desc">Koleksi tema undangan digital ringan dengan navigasi mulus, galeri foto teroptimasi, dan konfirmasi kehadiran instan.</p>
+              <div class="project-footer">
+                <span class="tech-pill">Vanilla JS &bull; SVG</span>
+                <button type="button" class="btn btn-text" data-detail="undangan-digital">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item Produk 2 -->
+          <article class="m3-card project-card" data-category="produk">
+            <div class="project-thumb thumb-tertiary">
+              <svg viewBox="0 0 320 180" class="thumb-svg" aria-hidden="true">
+                <polygon points="160,22 290,152 30,152" fill="currentColor" opacity="0.12"/>
+                <rect x="64" y="34" width="192" height="112" rx="18" fill="none" stroke="currentColor" stroke-width="2" opacity="0.45"/>
+                <text x="160" y="86" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="18">Kartu Interaktif</text>
+                <text x="160" y="110" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="12" opacity="0.85">cards.digta.my.id</text>
+              </svg>
+              <span class="project-badge">Produk</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Seri Kartu Ucapan Web Interaktif</h3>
+              <p class="project-desc">Paket kartu ucapan digital multi-tema dengan ilustrasi vektor SVG tajam dan animasi interaktif tanpa beban skrip berat.</p>
+              <div class="project-footer">
+                <span class="tech-pill">CSS3 &bull; Inline SVG</span>
+                <button type="button" class="btn btn-text" data-detail="kartu-interaktif">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item Blog -->
+          <article class="m3-card project-card" data-category="blog">
+            <div class="project-thumb thumb-secondary">
+              <svg viewBox="0 0 320 180" class="thumb-svg" aria-hidden="true">
+                <rect x="36" y="32" width="248" height="32" rx="10" fill="currentColor" opacity="0.15"/>
+                <rect x="36" y="76" width="196" height="24" rx="8" fill="currentColor" opacity="0.12"/>
+                <rect x="36" y="112" width="224" height="24" rx="8" fill="currentColor" opacity="0.12"/>
+                <text x="160" y="156" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">blog.digta.my.id</text>
+              </svg>
+              <span class="project-badge">Blog</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Meracik Arsitektur Web Statis Tanpa Framework</h3>
+              <p class="project-desc">Catatan lengkap tentang alasan memisahkan aset CSS, JavaScript, dan data agar ringan dijalankan dari perangkat seluler.</p>
+              <div class="project-footer">
+                <span class="tech-pill">Artikel &bull; 4 Menit</span>
+                <a href="artikel.html" class="btn btn-text">Baca Artikel</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item Lab -->
+          <article class="m3-card project-card" data-category="lab">
+            <div class="project-thumb thumb-primary">
+              <svg viewBox="0 0 320 180" class="thumb-svg" aria-hidden="true">
+                <rect x="36" y="30" width="116" height="54" rx="12" fill="currentColor" opacity="0.16"/>
+                <rect x="168" y="30" width="116" height="54" rx="12" fill="currentColor" opacity="0.16"/>
+                <rect x="36" y="96" width="248" height="54" rx="12" fill="currentColor" opacity="0.16"/>
+                <text x="160" y="128" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="15">Material You Token Lab</text>
+              </svg>
+              <span class="project-badge">Lab</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Eksperimen Mini-CMS &amp; Dynamic Color</h3>
+              <p class="project-desc">Pengujian sistem token warna adaptif dan perakitan komponen statis modular di Cloudflare Pages tanpa framework.</p>
+              <div class="project-footer">
+                <span class="tech-pill">CSS Tokens &bull; Vanilla</span>
+                <button type="button" class="btn btn-text" data-detail="digta-lab">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item Galery -->
+          <article class="m3-card project-card" data-category="galery">
+            <div class="project-thumb thumb-tertiary">
+              <svg viewBox="0 0 320 180" class="thumb-svg" aria-hidden="true">
+                <circle cx="115" cy="90" r="44" fill="none" stroke="currentColor" stroke-width="3" opacity="0.65"/>
+                <circle cx="205" cy="90" r="44" fill="currentColor" opacity="0.18"/>
+                <text x="160" y="156" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">Pure Vector SVG Archive</text>
+              </svg>
+              <span class="project-badge">Galery</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Arsip Ilustrasi SVG &amp; Identitas Visual</h3>
+              <p class="project-desc">Kumpulan emblem, logo monogram, latar belakang geometris, dan potret vektor murni yang ditulis langsung dengan kode XML/SVG.</p>
+              <div class="project-footer">
+                <span class="tech-pill">Pure SVG &bull; Vector</span>
+                <button type="button" class="btn btn-text" data-detail="digta-galery">Detail</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="kontak">
+      <div class="container about-grid">
+        <div class="about-card m3-card surface-container">
+          <span class="section-eyebrow">Tentang Studio</span>
+          <h2 class="section-title">Ringan di Perangkat, Hangat di Tampilan</h2>
+          <p>
+            Seluruh ekosistem <strong>DIGTA</strong> dirancang agar nyaman diakses dari layar ponsel maupun desktop. Kenali lebih dekat latar belakang studio, filosofi rekayasa, dan peta jalan pengembangan di halaman profil kami.
+          </p>
+          <a href="about.html" class="btn btn-tonal">Baca Halaman About</a>
+        </div>
+
+        <div class="contact-card m3-card surface-container-high">
+          <span class="section-eyebrow">Kolaborasi</span>
+          <h2 class="section-title">Hubungi DIGTA</h2>
+          <p>Punya ide proyek web statis, undangan digital, atau kartu ucapan khusus? Mari diskusikan bersama.</p>
+
+          <div class="contact-methods">
+            <div class="contact-row">
+              <span class="contact-label">Domain</span>
+              <span class="contact-val">digta.my.id</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="email-copy-wrap">
+                <code id="studioEmail">halo@digta.my.id</code>
+                <button type="button" class="btn btn-tonal btn-sm" id="copyEmailBtn">Salin</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" class="btn btn-filled full-width" data-open-contact>Kirim Pesan Cepat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog m3-card surface-container-high">
+      <div class="modal-header">
+        <span class="chip chip-primary" id="modalCategory">Kategori</span>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Tutup Dialog">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Judul Karya</h3>
+      <p class="modal-body-text" id="modalDesc">Deskripsi lengkap.</p>
+      <div class="modal-highlights" id="modalHighlights"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-text" data-close-modal>Tutup</button>
+        <button type="button" class="btn btn-filled" data-open-contact>Diskusikan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="assets/img/logo-digta.svg" alt="Logo DIGTA" width="28" height="28" />
+        <span class="brand-divider"></span>
+        <span class="brand-text">DIGTA</span>
+      </div>
+      <nav class="footer-links" aria-label="Navigasi Footer">
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="about.html">About</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 DIGTA &mdash; Aris Ahmad.</p>
+    </div>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle" hidden>
+    <div class="modal-dialog m3-card surface-container-high">
+      <div class="modal-header">
+        <span class="chip chip-tertiary">Konsultasi DIGTA</span>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Tutup Form">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="contactModalTitle">Kirim Pesan ke Studio</h3>
+      <form id="contactForm" class="m3-form">
+        <div class="form-field">
+          <label for="senderName">Nama Anda</label>
+          <input type="text" id="senderName" name="senderName" placeholder="Contoh: Raka Pratama" required />
+        </div>
+        <div class="form-field">
+          <label for="serviceType">Topik / Kategori</label>
+          <select id="serviceType" name="serviceType">
+            <option value="Produk - Undangan Digital">Produk: Undangan Digital</option>
+            <option value="Produk - Kartu Interaktif">Produk: Kartu Ucapan Interaktif</option>
+            <option value="Lab - Web Statis">Lab: Pengembangan Web Statis</option>
+            <option value="Galery - Ilustrasi SVG">Galery: Desain Vektor / SVG</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="senderMessage">Catatan Singkat</label>
+          <textarea id="senderMessage" name="senderMessage" rows="3" placeholder="Tuliskan kebutuhan atau ide Anda..." required></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-text" data-close-modal>Batal</button>
+          <button type="submit" class="btn btn-filled">Kirim Pesan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- M3 Snackbar -->
+  <div class="m3-snackbar" id="snackbar" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/theme-engine.js?v=3" defer></script>
+  <script src="assets/js/data.js?v=3" defer></script>
+  <script src="assets/js/app.js?v=3" defer></script>
+</body>
+</html>
